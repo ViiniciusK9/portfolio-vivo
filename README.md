@@ -62,6 +62,12 @@ portfolio-vivo/
 └── README.md
 ```
 
+## No ar
+
+O site está publicado no GitHub Pages e pode ser acessado em: https://viiniciusk9.github.io/portfolio-vivo/
+
+Cada push na branch `main` atualiza o site automaticamente, pelo workflow `.github/workflows/pages.yml`.
+
 ## Executando localmente
 
 O projeto não possui processo de compilação ou dependências instaladas.
